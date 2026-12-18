@@ -91,3 +91,11 @@ An exclusive lock serializes writers. The report is a derived local copy.
 This guards against accidental changes and partial writes. A local clock, a
 local hash chain and a provider response cannot independently prove when the
 information was seen or prevent a privileged operator from rewriting history.
+
+## First forecast receipt
+
+The digest below commits to the first locked decision and, through its previous
+digest, the starting data. Verify it by hashing the bytes of local 001.json
+without its final newline. Only the digest is shared.
+
+    83631e5a841105353555dedc631552e6f5fe074094077804ac16a560b4c55106
