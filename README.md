@@ -1,5 +1,10 @@
 # randomtrader
 
+> **December 2026 prospective paper trial**
+> Start with [the study](study/README.md). It runs in isolation with the Python
+> standard library, reads local data and cannot place orders. The older projects
+> below have their own setup and execution paths. None are needed for this trial.
+
 LLM-driven options research and trading system.
 
 This repo is not trying to prove that an LLM can make money by free-associating
