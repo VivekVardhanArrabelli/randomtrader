@@ -1,9 +1,10 @@
 # randomtrader
 
-> **December 2026 prospective paper trial**
-> Start with [the study](study/README.md). It runs in isolation with the Python
-> standard library, reads local data and cannot place orders. The older projects
-> below have their own setup and execution paths. None are needed for this trial.
+> **December 2026 prospective paper studies**
+> The [US stock screen](study/market/README.md) tests stock selection. The
+> [original SPY study](study/README.md) tests the timing of market exposure.
+> Both simulators read local observations and have no order path. The older
+> projects below have separate setup and execution paths.
 
 LLM-driven options research and trading system.
 
